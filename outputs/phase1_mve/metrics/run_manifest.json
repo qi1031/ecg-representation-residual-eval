@@ -1,0 +1,1397 @@
+{
+  "runs": [
+    {
+      "task": "MI",
+      "seed": 20251019,
+      "group": "baseline",
+      "model": "logreg",
+      "chosen_params": [
+        {
+          "C": 0.01
+        },
+        {
+          "C": 0.01
+        },
+        {
+          "C": 0.01
+        },
+        {
+          "C": 0.01
+        },
+        {
+          "C": 0.01
+        }
+      ],
+      "n": 17084
+    },
+    {
+      "task": "MI",
+      "seed": 20251019,
+      "group": "baseline",
+      "model": "hgb",
+      "chosen_params": [
+        {
+          "max_leaf_nodes": 15,
+          "learning_rate": 0.05,
+          "max_iter": 200
+        },
+        {
+          "max_leaf_nodes": 15,
+          "learning_rate": 0.05,
+          "max_iter": 200
+        },
+        {
+          "max_leaf_nodes": 15,
+          "learning_rate": 0.05,
+          "max_iter": 200
+        },
+        {
+          "max_leaf_nodes": 15,
+          "learning_rate": 0.05,
+          "max_iter": 200
+        },
+        {
+          "max_leaf_nodes": 15,
+          "learning_rate": 0.05,
+          "max_iter": 200
+        }
+      ],
+      "n": 17084
+    },
+    {
+      "task": "MI",
+      "seed": 20251019,
+      "group": "A",
+      "model": "logreg",
+      "chosen_params": [
+        {
+          "C": 10.0
+        },
+        {
+          "C": 10.0
+        },
+        {
+          "C": 10.0
+        },
+        {
+          "C": 10.0
+        },
+        {
+          "C": 10.0
+        }
+      ],
+      "n": 17084
+    },
+    {
+      "task": "MI",
+      "seed": 20251019,
+      "group": "A",
+      "model": "hgb",
+      "chosen_params": [
+        {
+          "max_leaf_nodes": 31,
+          "learning_rate": 0.1,
+          "max_iter": 200
+        },
+        {
+          "max_leaf_nodes": 31,
+          "learning_rate": 0.05,
+          "max_iter": 200
+        },
+        {
+          "max_leaf_nodes": 31,
+          "learning_rate": 0.05,
+          "max_iter": 200
+        },
+        {
+          "max_leaf_nodes": 31,
+          "learning_rate": 0.1,
+          "max_iter": 200
+        },
+        {
+          "max_leaf_nodes": 31,
+          "learning_rate": 0.05,
+          "max_iter": 200
+        }
+      ],
+      "n": 17084
+    },
+    {
+      "task": "MI",
+      "seed": 20251019,
+      "group": "B",
+      "model": "logreg",
+      "chosen_params": [
+        {
+          "C": 0.1
+        },
+        {
+          "C": 1.0
+        },
+        {
+          "C": 1.0
+        },
+        {
+          "C": 0.1
+        },
+        {
+          "C": 0.1
+        }
+      ],
+      "n": 17084
+    },
+    {
+      "task": "MI",
+      "seed": 20251019,
+      "group": "B",
+      "model": "hgb",
+      "chosen_params": [
+        {
+          "max_leaf_nodes": 15,
+          "learning_rate": 0.05,
+          "max_iter": 200
+        },
+        {
+          "max_leaf_nodes": 15,
+          "learning_rate": 0.05,
+          "max_iter": 200
+        },
+        {
+          "max_leaf_nodes": 15,
+          "learning_rate": 0.05,
+          "max_iter": 200
+        },
+        {
+          "max_leaf_nodes": 15,
+          "learning_rate": 0.05,
+          "max_iter": 200
+        },
+        {
+          "max_leaf_nodes": 31,
+          "learning_rate": 0.05,
+          "max_iter": 200
+        }
+      ],
+      "n": 17084
+    },
+    {
+      "task": "MI",
+      "seed": 20251019,
+      "group": "A+B",
+      "model": "logreg",
+      "chosen_params": [
+        {
+          "C": 0.1
+        },
+        {
+          "C": 0.1
+        },
+        {
+          "C": 0.1
+        },
+        {
+          "C": 0.1
+        },
+        {
+          "C": 0.1
+        }
+      ],
+      "n": 17084
+    },
+    {
+      "task": "MI",
+      "seed": 20251019,
+      "group": "A+B",
+      "model": "hgb",
+      "chosen_params": [
+        {
+          "max_leaf_nodes": 31,
+          "learning_rate": 0.05,
+          "max_iter": 200
+        },
+        {
+          "max_leaf_nodes": 31,
+          "learning_rate": 0.05,
+          "max_iter": 200
+        },
+        {
+          "max_leaf_nodes": 31,
+          "learning_rate": 0.05,
+          "max_iter": 200
+        },
+        {
+          "max_leaf_nodes": 31,
+          "learning_rate": 0.05,
+          "max_iter": 200
+        },
+        {
+          "max_leaf_nodes": 31,
+          "learning_rate": 0.05,
+          "max_iter": 200
+        }
+      ],
+      "n": 17084
+    },
+    {
+      "task": "MI",
+      "seed": 20251020,
+      "group": "baseline",
+      "model": "logreg",
+      "chosen_params": [
+        {
+          "C": 0.01
+        },
+        {
+          "C": 0.01
+        },
+        {
+          "C": 0.1
+        },
+        {
+          "C": 0.01
+        },
+        {
+          "C": 0.01
+        }
+      ],
+      "n": 17084
+    },
+    {
+      "task": "MI",
+      "seed": 20251020,
+      "group": "baseline",
+      "model": "hgb",
+      "chosen_params": [
+        {
+          "max_leaf_nodes": 15,
+          "learning_rate": 0.05,
+          "max_iter": 200
+        },
+        {
+          "max_leaf_nodes": 15,
+          "learning_rate": 0.05,
+          "max_iter": 200
+        },
+        {
+          "max_leaf_nodes": 15,
+          "learning_rate": 0.05,
+          "max_iter": 200
+        },
+        {
+          "max_leaf_nodes": 15,
+          "learning_rate": 0.05,
+          "max_iter": 200
+        },
+        {
+          "max_leaf_nodes": 15,
+          "learning_rate": 0.05,
+          "max_iter": 200
+        }
+      ],
+      "n": 17084
+    },
+    {
+      "task": "MI",
+      "seed": 20251020,
+      "group": "A",
+      "model": "logreg",
+      "chosen_params": [
+        {
+          "C": 10.0
+        },
+        {
+          "C": 10.0
+        },
+        {
+          "C": 10.0
+        },
+        {
+          "C": 10.0
+        },
+        {
+          "C": 10.0
+        }
+      ],
+      "n": 17084
+    },
+    {
+      "task": "MI",
+      "seed": 20251020,
+      "group": "A",
+      "model": "hgb",
+      "chosen_params": [
+        {
+          "max_leaf_nodes": 31,
+          "learning_rate": 0.05,
+          "max_iter": 200
+        },
+        {
+          "max_leaf_nodes": 31,
+          "learning_rate": 0.05,
+          "max_iter": 200
+        },
+        {
+          "max_leaf_nodes": 31,
+          "learning_rate": 0.05,
+          "max_iter": 200
+        },
+        {
+          "max_leaf_nodes": 31,
+          "learning_rate": 0.05,
+          "max_iter": 200
+        },
+        {
+          "max_leaf_nodes": 31,
+          "learning_rate": 0.05,
+          "max_iter": 200
+        }
+      ],
+      "n": 17084
+    },
+    {
+      "task": "MI",
+      "seed": 20251020,
+      "group": "B",
+      "model": "logreg",
+      "chosen_params": [
+        {
+          "C": 10.0
+        },
+        {
+          "C": 0.1
+        },
+        {
+          "C": 10.0
+        },
+        {
+          "C": 0.1
+        },
+        {
+          "C": 0.1
+        }
+      ],
+      "n": 17084
+    },
+    {
+      "task": "MI",
+      "seed": 20251020,
+      "group": "B",
+      "model": "hgb",
+      "chosen_params": [
+        {
+          "max_leaf_nodes": 15,
+          "learning_rate": 0.05,
+          "max_iter": 200
+        },
+        {
+          "max_leaf_nodes": 15,
+          "learning_rate": 0.05,
+          "max_iter": 200
+        },
+        {
+          "max_leaf_nodes": 15,
+          "learning_rate": 0.05,
+          "max_iter": 200
+        },
+        {
+          "max_leaf_nodes": 15,
+          "learning_rate": 0.05,
+          "max_iter": 200
+        },
+        {
+          "max_leaf_nodes": 15,
+          "learning_rate": 0.05,
+          "max_iter": 200
+        }
+      ],
+      "n": 17084
+    },
+    {
+      "task": "MI",
+      "seed": 20251020,
+      "group": "A+B",
+      "model": "logreg",
+      "chosen_params": [
+        {
+          "C": 10.0
+        },
+        {
+          "C": 0.1
+        },
+        {
+          "C": 0.1
+        },
+        {
+          "C": 0.1
+        },
+        {
+          "C": 10.0
+        }
+      ],
+      "n": 17084
+    },
+    {
+      "task": "MI",
+      "seed": 20251020,
+      "group": "A+B",
+      "model": "hgb",
+      "chosen_params": [
+        {
+          "max_leaf_nodes": 31,
+          "learning_rate": 0.05,
+          "max_iter": 200
+        },
+        {
+          "max_leaf_nodes": 31,
+          "learning_rate": 0.05,
+          "max_iter": 200
+        },
+        {
+          "max_leaf_nodes": 31,
+          "learning_rate": 0.05,
+          "max_iter": 200
+        },
+        {
+          "max_leaf_nodes": 31,
+          "learning_rate": 0.05,
+          "max_iter": 200
+        },
+        {
+          "max_leaf_nodes": 31,
+          "learning_rate": 0.1,
+          "max_iter": 200
+        }
+      ],
+      "n": 17084
+    },
+    {
+      "task": "MI",
+      "seed": 20251021,
+      "group": "baseline",
+      "model": "logreg",
+      "chosen_params": [
+        {
+          "C": 0.01
+        },
+        {
+          "C": 0.01
+        },
+        {
+          "C": 0.01
+        },
+        {
+          "C": 0.01
+        },
+        {
+          "C": 0.01
+        }
+      ],
+      "n": 17084
+    },
+    {
+      "task": "MI",
+      "seed": 20251021,
+      "group": "baseline",
+      "model": "hgb",
+      "chosen_params": [
+        {
+          "max_leaf_nodes": 15,
+          "learning_rate": 0.05,
+          "max_iter": 200
+        },
+        {
+          "max_leaf_nodes": 15,
+          "learning_rate": 0.05,
+          "max_iter": 200
+        },
+        {
+          "max_leaf_nodes": 15,
+          "learning_rate": 0.05,
+          "max_iter": 200
+        },
+        {
+          "max_leaf_nodes": 15,
+          "learning_rate": 0.05,
+          "max_iter": 200
+        },
+        {
+          "max_leaf_nodes": 15,
+          "learning_rate": 0.05,
+          "max_iter": 200
+        }
+      ],
+      "n": 17084
+    },
+    {
+      "task": "MI",
+      "seed": 20251021,
+      "group": "A",
+      "model": "logreg",
+      "chosen_params": [
+        {
+          "C": 10.0
+        },
+        {
+          "C": 10.0
+        },
+        {
+          "C": 10.0
+        },
+        {
+          "C": 10.0
+        },
+        {
+          "C": 10.0
+        }
+      ],
+      "n": 17084
+    },
+    {
+      "task": "MI",
+      "seed": 20251021,
+      "group": "A",
+      "model": "hgb",
+      "chosen_params": [
+        {
+          "max_leaf_nodes": 31,
+          "learning_rate": 0.05,
+          "max_iter": 200
+        },
+        {
+          "max_leaf_nodes": 31,
+          "learning_rate": 0.05,
+          "max_iter": 200
+        },
+        {
+          "max_leaf_nodes": 31,
+          "learning_rate": 0.05,
+          "max_iter": 200
+        },
+        {
+          "max_leaf_nodes": 31,
+          "learning_rate": 0.05,
+          "max_iter": 200
+        },
+        {
+          "max_leaf_nodes": 31,
+          "learning_rate": 0.05,
+          "max_iter": 200
+        }
+      ],
+      "n": 17084
+    },
+    {
+      "task": "MI",
+      "seed": 20251021,
+      "group": "B",
+      "model": "logreg",
+      "chosen_params": [
+        {
+          "C": 0.1
+        },
+        {
+          "C": 1.0
+        },
+        {
+          "C": 10.0
+        },
+        {
+          "C": 10.0
+        },
+        {
+          "C": 0.1
+        }
+      ],
+      "n": 17084
+    },
+    {
+      "task": "MI",
+      "seed": 20251021,
+      "group": "B",
+      "model": "hgb",
+      "chosen_params": [
+        {
+          "max_leaf_nodes": 15,
+          "learning_rate": 0.05,
+          "max_iter": 200
+        },
+        {
+          "max_leaf_nodes": 15,
+          "learning_rate": 0.05,
+          "max_iter": 200
+        },
+        {
+          "max_leaf_nodes": 15,
+          "learning_rate": 0.05,
+          "max_iter": 200
+        },
+        {
+          "max_leaf_nodes": 15,
+          "learning_rate": 0.05,
+          "max_iter": 200
+        },
+        {
+          "max_leaf_nodes": 15,
+          "learning_rate": 0.05,
+          "max_iter": 200
+        }
+      ],
+      "n": 17084
+    },
+    {
+      "task": "MI",
+      "seed": 20251021,
+      "group": "A+B",
+      "model": "logreg",
+      "chosen_params": [
+        {
+          "C": 0.1
+        },
+        {
+          "C": 0.1
+        },
+        {
+          "C": 0.1
+        },
+        {
+          "C": 1.0
+        },
+        {
+          "C": 1.0
+        }
+      ],
+      "n": 17084
+    },
+    {
+      "task": "MI",
+      "seed": 20251021,
+      "group": "A+B",
+      "model": "hgb",
+      "chosen_params": [
+        {
+          "max_leaf_nodes": 31,
+          "learning_rate": 0.05,
+          "max_iter": 200
+        },
+        {
+          "max_leaf_nodes": 31,
+          "learning_rate": 0.05,
+          "max_iter": 200
+        },
+        {
+          "max_leaf_nodes": 31,
+          "learning_rate": 0.05,
+          "max_iter": 200
+        },
+        {
+          "max_leaf_nodes": 31,
+          "learning_rate": 0.05,
+          "max_iter": 200
+        },
+        {
+          "max_leaf_nodes": 31,
+          "learning_rate": 0.05,
+          "max_iter": 200
+        }
+      ],
+      "n": 17084
+    },
+    {
+      "task": "CD",
+      "seed": 20251019,
+      "group": "baseline",
+      "model": "logreg",
+      "chosen_params": [
+        {
+          "C": 0.01
+        },
+        {
+          "C": 0.01
+        },
+        {
+          "C": 0.01
+        },
+        {
+          "C": 0.01
+        },
+        {
+          "C": 0.01
+        }
+      ],
+      "n": 17084
+    },
+    {
+      "task": "CD",
+      "seed": 20251019,
+      "group": "baseline",
+      "model": "hgb",
+      "chosen_params": [
+        {
+          "max_leaf_nodes": 15,
+          "learning_rate": 0.05,
+          "max_iter": 200
+        },
+        {
+          "max_leaf_nodes": 15,
+          "learning_rate": 0.05,
+          "max_iter": 200
+        },
+        {
+          "max_leaf_nodes": 15,
+          "learning_rate": 0.05,
+          "max_iter": 200
+        },
+        {
+          "max_leaf_nodes": 15,
+          "learning_rate": 0.05,
+          "max_iter": 200
+        },
+        {
+          "max_leaf_nodes": 15,
+          "learning_rate": 0.05,
+          "max_iter": 200
+        }
+      ],
+      "n": 17084
+    },
+    {
+      "task": "CD",
+      "seed": 20251019,
+      "group": "A",
+      "model": "logreg",
+      "chosen_params": [
+        {
+          "C": 10.0
+        },
+        {
+          "C": 10.0
+        },
+        {
+          "C": 10.0
+        },
+        {
+          "C": 10.0
+        },
+        {
+          "C": 10.0
+        }
+      ],
+      "n": 17084
+    },
+    {
+      "task": "CD",
+      "seed": 20251019,
+      "group": "A",
+      "model": "hgb",
+      "chosen_params": [
+        {
+          "max_leaf_nodes": 31,
+          "learning_rate": 0.05,
+          "max_iter": 200
+        },
+        {
+          "max_leaf_nodes": 31,
+          "learning_rate": 0.05,
+          "max_iter": 200
+        },
+        {
+          "max_leaf_nodes": 31,
+          "learning_rate": 0.05,
+          "max_iter": 200
+        },
+        {
+          "max_leaf_nodes": 31,
+          "learning_rate": 0.05,
+          "max_iter": 200
+        },
+        {
+          "max_leaf_nodes": 31,
+          "learning_rate": 0.05,
+          "max_iter": 200
+        }
+      ],
+      "n": 17084
+    },
+    {
+      "task": "CD",
+      "seed": 20251019,
+      "group": "B",
+      "model": "logreg",
+      "chosen_params": [
+        {
+          "C": 10.0
+        },
+        {
+          "C": 10.0
+        },
+        {
+          "C": 10.0
+        },
+        {
+          "C": 1.0
+        },
+        {
+          "C": 10.0
+        }
+      ],
+      "n": 17084
+    },
+    {
+      "task": "CD",
+      "seed": 20251019,
+      "group": "B",
+      "model": "hgb",
+      "chosen_params": [
+        {
+          "max_leaf_nodes": 15,
+          "learning_rate": 0.05,
+          "max_iter": 200
+        },
+        {
+          "max_leaf_nodes": 15,
+          "learning_rate": 0.05,
+          "max_iter": 200
+        },
+        {
+          "max_leaf_nodes": 15,
+          "learning_rate": 0.05,
+          "max_iter": 200
+        },
+        {
+          "max_leaf_nodes": 15,
+          "learning_rate": 0.05,
+          "max_iter": 200
+        },
+        {
+          "max_leaf_nodes": 15,
+          "learning_rate": 0.05,
+          "max_iter": 200
+        }
+      ],
+      "n": 17084
+    },
+    {
+      "task": "CD",
+      "seed": 20251019,
+      "group": "A+B",
+      "model": "logreg",
+      "chosen_params": [
+        {
+          "C": 10.0
+        },
+        {
+          "C": 0.1
+        },
+        {
+          "C": 0.1
+        },
+        {
+          "C": 0.1
+        },
+        {
+          "C": 0.1
+        }
+      ],
+      "n": 17084
+    },
+    {
+      "task": "CD",
+      "seed": 20251019,
+      "group": "A+B",
+      "model": "hgb",
+      "chosen_params": [
+        {
+          "max_leaf_nodes": 15,
+          "learning_rate": 0.05,
+          "max_iter": 200
+        },
+        {
+          "max_leaf_nodes": 15,
+          "learning_rate": 0.05,
+          "max_iter": 200
+        },
+        {
+          "max_leaf_nodes": 15,
+          "learning_rate": 0.05,
+          "max_iter": 200
+        },
+        {
+          "max_leaf_nodes": 31,
+          "learning_rate": 0.05,
+          "max_iter": 200
+        },
+        {
+          "max_leaf_nodes": 31,
+          "learning_rate": 0.05,
+          "max_iter": 200
+        }
+      ],
+      "n": 17084
+    },
+    {
+      "task": "CD",
+      "seed": 20251020,
+      "group": "baseline",
+      "model": "logreg",
+      "chosen_params": [
+        {
+          "C": 0.01
+        },
+        {
+          "C": 0.1
+        },
+        {
+          "C": 0.01
+        },
+        {
+          "C": 0.01
+        },
+        {
+          "C": 0.01
+        }
+      ],
+      "n": 17084
+    },
+    {
+      "task": "CD",
+      "seed": 20251020,
+      "group": "baseline",
+      "model": "hgb",
+      "chosen_params": [
+        {
+          "max_leaf_nodes": 15,
+          "learning_rate": 0.05,
+          "max_iter": 200
+        },
+        {
+          "max_leaf_nodes": 15,
+          "learning_rate": 0.05,
+          "max_iter": 200
+        },
+        {
+          "max_leaf_nodes": 15,
+          "learning_rate": 0.05,
+          "max_iter": 200
+        },
+        {
+          "max_leaf_nodes": 15,
+          "learning_rate": 0.05,
+          "max_iter": 200
+        },
+        {
+          "max_leaf_nodes": 15,
+          "learning_rate": 0.05,
+          "max_iter": 200
+        }
+      ],
+      "n": 17084
+    },
+    {
+      "task": "CD",
+      "seed": 20251020,
+      "group": "A",
+      "model": "logreg",
+      "chosen_params": [
+        {
+          "C": 10.0
+        },
+        {
+          "C": 10.0
+        },
+        {
+          "C": 10.0
+        },
+        {
+          "C": 10.0
+        },
+        {
+          "C": 10.0
+        }
+      ],
+      "n": 17084
+    },
+    {
+      "task": "CD",
+      "seed": 20251020,
+      "group": "A",
+      "model": "hgb",
+      "chosen_params": [
+        {
+          "max_leaf_nodes": 31,
+          "learning_rate": 0.05,
+          "max_iter": 200
+        },
+        {
+          "max_leaf_nodes": 15,
+          "learning_rate": 0.05,
+          "max_iter": 200
+        },
+        {
+          "max_leaf_nodes": 15,
+          "learning_rate": 0.05,
+          "max_iter": 200
+        },
+        {
+          "max_leaf_nodes": 31,
+          "learning_rate": 0.05,
+          "max_iter": 200
+        },
+        {
+          "max_leaf_nodes": 31,
+          "learning_rate": 0.05,
+          "max_iter": 200
+        }
+      ],
+      "n": 17084
+    },
+    {
+      "task": "CD",
+      "seed": 20251020,
+      "group": "B",
+      "model": "logreg",
+      "chosen_params": [
+        {
+          "C": 0.1
+        },
+        {
+          "C": 0.1
+        },
+        {
+          "C": 0.1
+        },
+        {
+          "C": 1.0
+        },
+        {
+          "C": 1.0
+        }
+      ],
+      "n": 17084
+    },
+    {
+      "task": "CD",
+      "seed": 20251020,
+      "group": "B",
+      "model": "hgb",
+      "chosen_params": [
+        {
+          "max_leaf_nodes": 15,
+          "learning_rate": 0.05,
+          "max_iter": 200
+        },
+        {
+          "max_leaf_nodes": 15,
+          "learning_rate": 0.05,
+          "max_iter": 200
+        },
+        {
+          "max_leaf_nodes": 15,
+          "learning_rate": 0.05,
+          "max_iter": 200
+        },
+        {
+          "max_leaf_nodes": 15,
+          "learning_rate": 0.05,
+          "max_iter": 200
+        },
+        {
+          "max_leaf_nodes": 15,
+          "learning_rate": 0.05,
+          "max_iter": 200
+        }
+      ],
+      "n": 17084
+    },
+    {
+      "task": "CD",
+      "seed": 20251020,
+      "group": "A+B",
+      "model": "logreg",
+      "chosen_params": [
+        {
+          "C": 10.0
+        },
+        {
+          "C": 0.1
+        },
+        {
+          "C": 0.1
+        },
+        {
+          "C": 0.1
+        },
+        {
+          "C": 0.1
+        }
+      ],
+      "n": 17084
+    },
+    {
+      "task": "CD",
+      "seed": 20251020,
+      "group": "A+B",
+      "model": "hgb",
+      "chosen_params": [
+        {
+          "max_leaf_nodes": 31,
+          "learning_rate": 0.05,
+          "max_iter": 200
+        },
+        {
+          "max_leaf_nodes": 31,
+          "learning_rate": 0.05,
+          "max_iter": 200
+        },
+        {
+          "max_leaf_nodes": 31,
+          "learning_rate": 0.05,
+          "max_iter": 200
+        },
+        {
+          "max_leaf_nodes": 31,
+          "learning_rate": 0.05,
+          "max_iter": 200
+        },
+        {
+          "max_leaf_nodes": 15,
+          "learning_rate": 0.05,
+          "max_iter": 200
+        }
+      ],
+      "n": 17084
+    },
+    {
+      "task": "CD",
+      "seed": 20251021,
+      "group": "baseline",
+      "model": "logreg",
+      "chosen_params": [
+        {
+          "C": 0.01
+        },
+        {
+          "C": 0.01
+        },
+        {
+          "C": 0.01
+        },
+        {
+          "C": 0.01
+        },
+        {
+          "C": 0.01
+        }
+      ],
+      "n": 17084
+    },
+    {
+      "task": "CD",
+      "seed": 20251021,
+      "group": "baseline",
+      "model": "hgb",
+      "chosen_params": [
+        {
+          "max_leaf_nodes": 15,
+          "learning_rate": 0.05,
+          "max_iter": 200
+        },
+        {
+          "max_leaf_nodes": 15,
+          "learning_rate": 0.05,
+          "max_iter": 200
+        },
+        {
+          "max_leaf_nodes": 15,
+          "learning_rate": 0.05,
+          "max_iter": 200
+        },
+        {
+          "max_leaf_nodes": 15,
+          "learning_rate": 0.05,
+          "max_iter": 200
+        },
+        {
+          "max_leaf_nodes": 15,
+          "learning_rate": 0.05,
+          "max_iter": 200
+        }
+      ],
+      "n": 17084
+    },
+    {
+      "task": "CD",
+      "seed": 20251021,
+      "group": "A",
+      "model": "logreg",
+      "chosen_params": [
+        {
+          "C": 10.0
+        },
+        {
+          "C": 10.0
+        },
+        {
+          "C": 10.0
+        },
+        {
+          "C": 10.0
+        },
+        {
+          "C": 10.0
+        }
+      ],
+      "n": 17084
+    },
+    {
+      "task": "CD",
+      "seed": 20251021,
+      "group": "A",
+      "model": "hgb",
+      "chosen_params": [
+        {
+          "max_leaf_nodes": 15,
+          "learning_rate": 0.05,
+          "max_iter": 200
+        },
+        {
+          "max_leaf_nodes": 31,
+          "learning_rate": 0.05,
+          "max_iter": 200
+        },
+        {
+          "max_leaf_nodes": 15,
+          "learning_rate": 0.05,
+          "max_iter": 200
+        },
+        {
+          "max_leaf_nodes": 15,
+          "learning_rate": 0.05,
+          "max_iter": 200
+        },
+        {
+          "max_leaf_nodes": 31,
+          "learning_rate": 0.05,
+          "max_iter": 200
+        }
+      ],
+      "n": 17084
+    },
+    {
+      "task": "CD",
+      "seed": 20251021,
+      "group": "B",
+      "model": "logreg",
+      "chosen_params": [
+        {
+          "C": 0.1
+        },
+        {
+          "C": 10.0
+        },
+        {
+          "C": 0.1
+        },
+        {
+          "C": 10.0
+        },
+        {
+          "C": 1.0
+        }
+      ],
+      "n": 17084
+    },
+    {
+      "task": "CD",
+      "seed": 20251021,
+      "group": "B",
+      "model": "hgb",
+      "chosen_params": [
+        {
+          "max_leaf_nodes": 15,
+          "learning_rate": 0.05,
+          "max_iter": 200
+        },
+        {
+          "max_leaf_nodes": 15,
+          "learning_rate": 0.05,
+          "max_iter": 200
+        },
+        {
+          "max_leaf_nodes": 15,
+          "learning_rate": 0.05,
+          "max_iter": 200
+        },
+        {
+          "max_leaf_nodes": 15,
+          "learning_rate": 0.05,
+          "max_iter": 200
+        },
+        {
+          "max_leaf_nodes": 15,
+          "learning_rate": 0.05,
+          "max_iter": 200
+        }
+      ],
+      "n": 17084
+    },
+    {
+      "task": "CD",
+      "seed": 20251021,
+      "group": "A+B",
+      "model": "logreg",
+      "chosen_params": [
+        {
+          "C": 0.1
+        },
+        {
+          "C": 0.1
+        },
+        {
+          "C": 10.0
+        },
+        {
+          "C": 0.1
+        },
+        {
+          "C": 0.1
+        }
+      ],
+      "n": 17084
+    },
+    {
+      "task": "CD",
+      "seed": 20251021,
+      "group": "A+B",
+      "model": "hgb",
+      "chosen_params": [
+        {
+          "max_leaf_nodes": 31,
+          "learning_rate": 0.05,
+          "max_iter": 200
+        },
+        {
+          "max_leaf_nodes": 31,
+          "learning_rate": 0.05,
+          "max_iter": 200
+        },
+        {
+          "max_leaf_nodes": 31,
+          "learning_rate": 0.05,
+          "max_iter": 200
+        },
+        {
+          "max_leaf_nodes": 31,
+          "learning_rate": 0.05,
+          "max_iter": 200
+        },
+        {
+          "max_leaf_nodes": 31,
+          "learning_rate": 0.05,
+          "max_iter": 200
+        }
+      ],
+      "n": 17084
+    }
+  ],
+  "elapsed_min": 2.23
+}

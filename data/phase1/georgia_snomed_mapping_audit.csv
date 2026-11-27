@@ -1,0 +1,112 @@
+﻿snomed,dx_name,abbreviation,scored_2020,local_records,raw_occurrences,official_georgia_records,diff_local_minus_official,match
+164934002,t wave abnormal,TAb,1,2306,2306,2306,0,exact
+428750005,nonspecific st t abnormality,NSSTTA,0,1883,1883,1883,0,exact
+426783006,sinus rhythm,NSR,1,1752,1752,1752,0,exact
+426177001,sinus bradycardia,SB,1,1677,1677,1677,0,exact
+111975006,prolonged qt interval,LQT,1,1391,1391,1391,0,exact
+427084000,sinus tachycardia,STach,1,1261,1261,1261,0,exact
+164873001,left ventricular hypertrophy,LVH,0,1232,1233,1232,0,exact
+164930006,st interval abnormal,STIAb,0,992,992,992,0,exact
+39732003,left axis deviation,LAD,1,940,940,940,0,exact
+425623009,lateral ischaemia,LIs,0,903,905,903,0,exact
+67741000119109,left atrial enlargement,LAE,0,870,870,870,0,exact
+59931005,t wave inversion,TInv,1,812,812,812,0,exact
+270492004,1st degree av block,IAVB,1,769,769,769,0,exact
+284470004,premature atrial contraction,PAC,1,639,1236,639,0,exact
+164889003,atrial fibrillation,AF,1,570,570,570,0,exact
+59118001,right bundle branch block,RBBB,1,542,542,542,0,exact
+164917005,qwave abnormal,QAb,1,464,464,464,0,exact
+427393009,sinus arrhythmia,SA,1,455,455,455,0,exact
+425419005,inferior ischaemia,IIs,0,451,451,451,0,exact
+713426002,incomplete right bundle branch block,IRBBB,1,407,407,407,0,exact
+251146004,low qrs voltages,LQRSV,1,374,374,374,0,exact
+17338001,ventricular premature beats,VPB,1,357,387,357,0,exact
+426434006,anterior ischemia,AnMIs,0,281,281,281,0,exact
+164909002,left bundle branch block,LBBB,1,231,231,231,0,exact
+698252002,nonspecific intraventricular conduction disorder,NSIVCB,1,203,203,203,0,exact
+164890007,atrial flutter,AFL,1,186,186,186,0,exact
+445118002,left anterior fascicular block,LAnFB,1,180,180,180,0,exact
+428417006,early repolarization,ERe,0,140,140,140,0,exact
+164931005,st elevation,STE,0,134,134,134,0,exact
+6374002,bundle branch block,BBB,0,116,116,116,0,exact
+89792004,right ventricular hypertrophy,RVH,0,86,86,86,0,exact
+251120003,incomplete left bundle branch block,ILBBB,0,86,86,86,0,exact
+47665007,right axis deviation,RAD,1,83,83,83,0,exact
+233917008,av block,AVB,0,74,74,74,0,exact
+253352002,left atrial abnormality,LAA,0,72,72,72,0,exact
+266249003,ventricular hypertrophy,VH,0,71,71,71,0,exact
+195126007,atrial hypertrophy,AH,0,60,60,60,0,exact
+251268003,atrial pacing pattern,AP,0,52,52,52,0,exact
+251266004,ventricular pacing pattern,VPP,0,46,46,46,0,exact
+164884008,ventricular ectopics,VEB,0,41,42,41,0,exact
+429622005,st depression,STD,0,38,38,38,0,exact
+426761007,supraventricular tachycardia,SVT,0,32,32,32,0,exact
+713427006,complete right bundle branch block,CRBBB,1,28,28,28,0,exact
+713422000,atrial tachycardia,ATach,0,28,28,28,0,exact
+445211001,left posterior fascicular block,LPFB,0,25,25,25,0,exact
+195042002,2nd degree av block,IIAVB,0,23,23,23,0,exact
+426664006,accelerated junctional rhythm,AJR,0,19,19,19,0,exact
+253339007,right atrial abnormality,RAAb,0,14,14,14,0,exact
+251139008,suspect arm ecg leads reversed,ALR,0,12,12,12,0,exact
+164921003,r wave abnormal,RAb,0,10,10,10,0,exact
+27885002,complete heart block,CHB,0,8,8,8,0,exact
+195101003,wandering atrial pacemaker,WAP,0,7,7,7,0,exact
+164865005,myocardial infarction,MI,0,7,7,7,0,exact
+426627000,bradycardia,Brady,1,6,6,6,0,exact
+55930002,s t changes,STC,0,6,6,6,0,exact
+426995002,junctional escape,JE,0,5,5,5,0,exact
+426648003,junctional tachycardia,JTach,0,4,4,4,0,exact
+164896001,ventricular fibrillation,VF,0,3,3,3,0,exact
+195060002,ventricular pre excitation,VPEx,0,2,2,2,0,exact
+74390002,wolff parkinson white pattern,WPW,0,2,2,2,0,exact
+195080001,atrial fibrillation and flutter,AFAFL,0,2,2,2,0,exact
+11157007,ventricular bigeminy,VBig,0,2,2,2,0,exact
+49578007,shortened pr interval,SPRI,0,2,2,2,0,exact
+81898007,ventricular escape rhythm,VEsR,0,1,1,1,0,exact
+413444003,acute myocardial ischemia,AMIs,0,1,1,1,0,exact
+251180001,ventricular trigeminy,VTrig,0,1,1,1,0,exact
+63593006,supraventricular premature beats,SVPB,1,1,1,1,0,exact
+77867006,decreased qt interval,SQT,0,0,0,0,0,exact
+82226007,diffuse intraventricular block,DIB,0,0,0,0,0,exact
+704997005,inferior ST segment depression,ISTD,0,0,0,0,0,exact
+53741008,coronary heart disease,CHD,0,0,0,0,0,exact
+698247007,cardiac dysrhythmia,CD,0,0,0,0,0,exact
+49260003,idioventricular rhythm,IR,0,0,0,0,0,exact
+84114007,heart failure,HF,0,0,0,0,0,exact
+65778007,sinoatrial block,SAB,0,0,0,0,0,exact
+75532003,ventricular escape beat,VEsB,0,0,0,0,0,exact
+54016002,mobitz type i wenckebach atrioventricular block,MoI,0,0,0,0,0,exact
+60423000,sinus node dysfunction,SND,0,0,0,0,0,exact
+74615001,brady tachy syndrome,BTS,0,0,0,0,0,exact
+57054005,acute myocardial infarction,AMI,0,0,0,0,0,exact
+54329005,anterior myocardial infarction,AnMI,0,0,0,0,0,exact
+67198005,paroxysmal supraventricular tachycardia,PSVT,0,0,0,0,0,exact
+10370003,pacing rhythm,PR,1,0,0,0,0,exact
+446813000,left atrial hypertrophy,LAH,0,0,0,0,0,exact
+446358003,right atrial hypertrophy,RAH,0,0,0,0,0,exact
+13640000,fusion beats,FB,0,0,0,0,0,exact
+164861001,myocardial ischemia,MIs,0,0,0,0,0,exact
+164867002,old myocardial infarction,OldMI,0,0,0,0,0,exact
+164895002,ventricular tachycardia,VTach,0,0,0,0,0,exact
+164937009,u wave abnormal,UAb,0,0,0,0,0,exact
+164947007,prolonged pr interval,LPR,1,0,0,0,0,exact
+164951009,abnormal QRS,abQRS,0,0,0,0,0,exact
+204384007,congenital incomplete atrioventricular heart block,CIAHB,0,0,0,0,0,exact
+251164006,junctional premature complex,JPC,0,0,0,0,0,exact
+251168009,supraventricular bigeminy,SVB,0,0,0,0,0,exact
+251170000,blocked premature atrial contraction,BPAC,0,0,0,0,0,exact
+251173003,atrial bigeminy,AB,0,0,0,0,0,exact
+251182009,paired ventricular premature complexes,VPVC,0,0,0,0,0,exact
+251200008,indeterminate cardiac axis,ICA,0,0,0,0,0,exact
+251259000,high t-voltage,HTV,0,0,0,0,0,exact
+266257000,transient ischemic attack,TIA,0,0,0,0,0,exact
+282825002,paroxysmal atrial fibrillation,PAF,0,0,0,0,0,exact
+29320008,atrioventricular junctional rhythm,AVJR,0,0,0,0,0,exact
+314208002,rapid atrial fibrillation,RAF,0,0,0,0,0,exact
+368009,heart valve disorder,HVD,0,0,0,0,0,exact
+111288001,ventricular flutter,VFL,0,0,0,0,0,exact
+413844008,chronic myocardial ischemia,CMI,0,0,0,0,0,exact
+425856008,paroxysmal ventricular tachycardia,PVT,0,0,0,0,0,exact
+426749004,chronic atrial fibrillation,CAF,0,0,0,0,0,exact
+427172004,premature ventricular contractions,PVC,1,0,0,0,0,exact
+370365005,left ventricular strain,LVS,0,0,0,0,0,exact

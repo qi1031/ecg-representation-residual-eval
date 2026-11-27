@@ -1,0 +1,25 @@
+{
+  "n_predictions": 201528,
+  "n_records": 7464,
+  "n_models": 9,
+  "n_seeds": 3,
+  "device": "cuda",
+  "seeds": [
+    20251019,
+    20251020,
+    20251021
+  ],
+  "models": [
+    "A-HGB",
+    "B-HGB",
+    "A+B-HGB",
+    "C-original-ResNet1D",
+    "C-original-TCN",
+    "C-only-ResNet1D",
+    "C-only-TCN",
+    "C+A+B-ResNet1D",
+    "C+A+B-TCN"
+  ],
+  "predictions_sha256": "0c12c9dbd41bc631ec29ebade9a7bb4189593508c6c9ce886f7542d099176f3c",
+  "elapsed_sec": 20.8
+}

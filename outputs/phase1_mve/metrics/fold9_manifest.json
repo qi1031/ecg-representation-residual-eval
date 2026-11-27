@@ -1,0 +1,5 @@
+{
+  "n_val_records": 2146,
+  "n_val_patients": 1917,
+  "note": "fold 9 只评估一次；超参与阈值均由 folds 1-8 决定"
+}

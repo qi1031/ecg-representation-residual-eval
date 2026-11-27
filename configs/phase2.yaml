@@ -1,0 +1,44 @@
+# Phase 2（路线 C）实验协议。冻结后不得修改。
+
+data:
+  cache: "data/phase1/dl_signals.npy"
+  index: "data/phase1/dl_index.parquet"
+  folds_source: "data/phase1"          # 复用 Phase 1 的 folds_{task}_seed{seed}.csv
+  folds_train: [1, 2, 3, 4, 5, 6, 7, 8]
+  fold_val: 9
+  fold_test: 10                        # 完全冻结
+
+labels: ["MI", "CD"]
+seeds: [20251019, 20251020, 20251021]
+
+models:
+  resnet:
+    width: 64
+    blocks: [2, 2, 2, 2]
+    kernel: 7
+    dropout: 0.1
+  tcn:
+    channels: 64
+    dilations: [1, 2, 4, 8]
+    kernel: 3
+    dropout: 0.1
+
+train:
+  batch_size: 64
+  max_epochs: 25
+  patience: 5
+  lr: 0.001
+  weight_decay: 0.0001
+  amp: true
+  num_workers: 0
+  inner_val_frac: 0.15
+  grad_clip: 1.0
+
+evaluation:
+  target_specificity: 0.90
+  bootstrap_reps: 1000
+  bootstrap_seed: 20251019
+
+# 预注册说明：
+# - 架构与优化器超参固定（不按折调参）；C 的调参预算低于 A/B，结论偏保守。
+# - 每个 (task, seed) 用同一 folds CSV，与 Phase 1 完全配对。

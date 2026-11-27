@@ -1,0 +1,56 @@
+{
+  "ribeiro2020twelve": {
+    "doi": "10.1038/s41467-020-15432-4",
+    "title": "Automatic diagnosis of the 12-lead ECG using a deep neural network",
+    "authors": [
+      "Antônio H. Ribeiro",
+      "Manoel Horta Ribeiro",
+      "Gabriela M. M. Paixão",
+      "Derick M. Oliveira",
+      "Paulo R. Gomes",
+      "Jéssica A. Canazart",
+      "Milton P. S. Ferreira",
+      "Carl R. Andersson",
+      "Peter W. Macfarlane",
+      "Wagner Meira",
+      "Thomas B. Schön",
+      "Antonio Luiz P. Ribeiro"
+    ],
+    "journal": "Nature Communications",
+    "year": 2020,
+    "volume": "11",
+    "pages": null,
+    "article_number": "1760"
+  },
+  "hong2020review": {
+    "doi": "10.1016/j.compbiomed.2020.103801",
+    "title": "Opportunities and challenges of deep learning methods for electrocardiogram data: A systematic review",
+    "authors": [
+      "Shenda Hong",
+      "Yuxi Zhou",
+      "Junyuan Shang",
+      "Cao Xiao",
+      "Jimeng Sun"
+    ],
+    "journal": "Computers in Biology and Medicine",
+    "year": 2020,
+    "volume": "122",
+    "pages": "103801",
+    "article_number": "103801"
+  },
+  "sahoo2017wavelet": {
+    "doi": "10.1016/j.measurement.2017.05.022",
+    "title": "Multiresolution wavelet transform based feature extraction and ECG classification to detect cardiac abnormalities",
+    "authors": [
+      "Santanu Sahoo",
+      "Bhupen Kanungo",
+      "Suresh Behera",
+      "Sukanta Sabut"
+    ],
+    "journal": "Measurement",
+    "year": 2017,
+    "volume": "108",
+    "pages": "55-66",
+    "article_number": null
+  }
+}

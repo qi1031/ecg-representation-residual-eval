@@ -1,0 +1,59 @@
+﻿group,version,index,feature,unit,leads,definition,method
+A,A-v1.0,1,hr_bpm,bpm,II,心率 = 60 / 中位 RR 间期,R 峰检测后取 RR 中位数
+A,A-v1.0,2,rr_mean_ms,ms,II,RR 间期均值,相邻 R 峰间隔
+A,A-v1.0,3,rr_sd_ms,ms,II,RR 间期标准差,相邻 R 峰间隔
+A,A-v1.0,4,rr_rmssd_ms,ms,II,相邻 RR 差值的均方根,RMSSD
+A,A-v1.0,5,qrs_dur_ms,ms,多导联,QRS 时限（起止点差）,多导联导数包络 15% 阈值，跨搏中位数
+A,A-v1.0,6,qt_ms,ms,多导联,QT 间期（QRS 起点到 T 波终点）,T 波终点：幅度降至峰值 15% 处
+A,A-v1.0,7,qtc_bazett_ms,ms,多导联,QTc = QT / sqrt(RR 秒),Bazett 校正
+A,A-v1.0,8,pr_ms,ms,II,PR 间期（P 起点到 QRS 起点）,lead II P 波阈值法；不可测为缺失
+A,A-v1.0,9,qrs_axis_deg,deg,-90~90,额面 QRS 电轴,"atan2(QRS 净面积 aVF, I)"
+A,A-v1.0,10,t_axis_deg,deg,-180~180,额面 T 波电轴,"atan2(T 幅值 aVF, I)"
+A,A-v1.0,11,sokolow_lyon_mv,mV,"V1,V5,V6","Sokolow-Lyon 电压 = |S_V1| + max(R_V5,R_V6)",标准电压标准
+A,A-v1.0,12,cornell_mv,mV,"aVL,V3",Cornell 电压 = R_aVL + |S_V3|,标准电压标准
+A,A-v1.0,13,st_max_abs_mv,mV,12 导联,各导联 J+60ms ST 水平绝对值的最大值,基线为 PR 段中位数
+A,A-v1.0,14,st_elev_leads,count,12 导联,ST 抬高 ≥0.1 mV 的导联数,J+60ms
+A,A-v1.0,15,st_dep_leads,count,12 导联,ST 压低 ≤-0.1 mV 的导联数,J+60ms
+A,A-v1.0,16,t_amp_max_abs_mv,mV,12 导联,T 波幅值绝对值的最大值,T 波主峰减基线
+A,A-v1.0,17,t_inv_leads,count,12 导联,T 波倒置（≤-0.1 mV）的导联数,T 波主峰
+A,A-v1.0,18,tpeak_tend_ms,ms,多导联,Tpeak-Tend 间期,T 峰到 T 终点
+A,A-v1.0,19,lead_std_mean_mv,mV,12 导联,各导联信号标准差（全段）的平均,原始 mV
+A,A-v1.0,20,lead_std_max_mv,mV,12 导联,各导联信号标准差的最大值,原始 mV
+A,A-v1.0,21,r_amp_max_mv,mV,12 导联,QRS 内最大正向幅值（全导联取最大）,相对 PR 基线
+A,A-v1.0,22,s_amp_min_mv,mV,12 导联,QRS 内最负向幅值（全导联取最小）,相对 PR 基线
+A,A-v1.0,23,qrs_amp_range_mv,mV,12 导联,r_amp_max - s_amp_min,峰峰值
+A,A-v1.0,24,qrs_area_mean_mv,mV,12 导联,QRS 净面积绝对值的跨导联均值,积分 (x-baseline)
+A,A-v1.0,25,r_v5_mv,mV,V5,V5 R 波幅值,QRS 内最大值减基线
+A,A-v1.0,26,s_v1_mv,mV,V1,V1 S 波深度,QRS 内最小值减基线
+A,A-v1.0,27,r_avl_mv,mV,aVL,aVL R 波幅值,QRS 内最大值减基线
+A,A-v1.0,28,q_iii_mv,mV,III,III 导联 Q 波深度,QRS 起点至 R 峰间最小值减基线
+A,A-v1.0,29,q_avf_mv,mV,aVF,aVF 导联 Q 波深度,QRS 起点至 R 峰间最小值减基线
+A,A-v1.0,30,t_ii_mv,mV,II,II 导联 T 波幅值,T 波主峰减基线
+A,A-v1.0,31,t_v2_mv,mV,V2,V2 导联 T 波幅值,T 波主峰减基线
+A,A-v1.0,32,t_v5_mv,mV,V5,V5 导联 T 波幅值,T 波主峰减基线
+A,A-v1.0,33,st_v2_mv,mV,V2,V2 导联 ST 水平（J+60ms）,减 PR 基线
+A,A-v1.0,34,st_v5_mv,mV,V5,V5 导联 ST 水平（J+60ms）,减 PR 基线
+B,B-v1.0,1,bp_0p5_4_rel,ratio,12 导联均值,0.5–4 Hz 相对功率,Welch PSD 频带功率/总功率
+B,B-v1.0,2,bp_4_8_rel,ratio,12 导联均值,4–8 Hz 相对功率,Welch
+B,B-v1.0,3,bp_8_15_rel,ratio,12 导联均值,8–15 Hz 相对功率,Welch
+B,B-v1.0,4,bp_15_30_rel,ratio,12 导联均值,15–30 Hz 相对功率,Welch
+B,B-v1.0,5,bp_30_45_rel,ratio,12 导联均值,30–45 Hz 相对功率,Welch
+B,B-v1.0,6,spectral_entropy,nats,12 导联均值,归一化功率谱熵,-Σp·ln p / ln N（0.5–45 Hz）
+B,B-v1.0,7,dominant_freq_hz,Hz,12 导联均值,主频,PSD 最大处频率（0.5–45 Hz）
+B,B-v1.0,8,band_ratio_low_high,ratio,12 导联均值,低频/高频功率比,(0.5–4)/(15–45) Hz
+B,B-v1.0,9,wav_rel_A5,ratio,12 导联均值,db4 5 层近似系数相对能量（0–3.9 Hz）,小波能量/总能量
+B,B-v1.0,10,wav_rel_D5,ratio,12 导联均值,D5 相对能量（3.9–7.8 Hz）,同上
+B,B-v1.0,11,wav_rel_D4,ratio,12 导联均值,D4 相对能量（7.8–15.6 Hz）,同上
+B,B-v1.0,12,wav_rel_D3,ratio,12 导联均值,D3 相对能量（15.6–31.25 Hz）,同上
+B,B-v1.0,13,wav_rel_D2,ratio,12 导联均值,D2 相对能量（31.25–62.5 Hz）,同上
+B,B-v1.0,14,wav_rel_D1,ratio,12 导联均值,D1 相对能量（62.5–125 Hz）,同上
+B,B-v1.0,15,wav_v5_rel_A5,ratio,V5,V5 A5 相对能量,同上
+B,B-v1.0,16,wav_v5_rel_D5,ratio,V5,V5 D5 相对能量,同上
+B,B-v1.0,17,wav_v5_rel_D4,ratio,V5,V5 D4 相对能量,同上
+B,B-v1.0,18,wav_v5_rel_D3,ratio,V5,V5 D3 相对能量,同上
+B,B-v1.0,19,wav_v5_rel_D2,ratio,V5,V5 D2 相对能量,同上
+B,B-v1.0,20,wav_v5_rel_D1,ratio,V5,V5 D1 相对能量,同上
+B,B-v1.0,21,wav_entropy,nats,12 导联均值,小波子带能量熵,对 6 个子带相对能量求熵
+B,B-v1.0,22,bp_8_15_v1v3_rel,ratio,V1–V3 均值,V1–V3 的 8–15 Hz 相对功率,Welch
+B,B-v1.0,23,bp_8_15_v5v6_rel,ratio,V5–V6 均值,V5–V6 的 8–15 Hz 相对功率,Welch
+B,B-v1.0,24,bp_8_15_ratio_v5v6_v1v3,ratio,-,V5–V6 与 V1–V3 的 8–15 Hz 功率比,空间对比（非空间 DFT）

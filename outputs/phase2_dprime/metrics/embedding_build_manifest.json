@@ -1,0 +1,8 @@
+{
+  "runs": 60,
+  "elapsed_min": 137.4,
+  "deterministic": {
+    "resnet": true,
+    "tcn": false
+  }
+}

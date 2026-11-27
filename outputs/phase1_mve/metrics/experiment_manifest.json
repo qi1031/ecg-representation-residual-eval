@@ -1,0 +1,28 @@
+{
+  "config_phase1_sha256": "8c82715f7819f60537d7cf2cf932ab13af050f9c34fc0238d3efea6366bb32ed",
+  "config_project_sha256": "b9ec8e3c9613f2e5d6f05d581301625abcf09050a946777532b9d225f79bec6c",
+  "code_sha256": "8a04eb7f1073b1879d3ac9e6d01520e9cb2a871919a5af463a520569b2b29d64",
+  "tasks": [
+    "MI",
+    "CD"
+  ],
+  "models": [
+    "logreg",
+    "hgb"
+  ],
+  "seeds": [
+    20251019,
+    20251020,
+    20251021
+  ],
+  "groups": [
+    "baseline",
+    "A",
+    "B",
+    "A+B"
+  ],
+  "target_specificity": 0.9,
+  "elapsed_min": 2.23,
+  "fold10_used": false,
+  "georgia_used": false
+}

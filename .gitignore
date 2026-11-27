@@ -1,0 +1,23 @@
+# Raw ECG datasets (must be downloaded from PhysioNet)
+data/raw/
+data/phase3_final_test/
+data/phase4_5A1_georgia_header_staging/
+
+# Large binary waveform caches, embeddings, and model checkpoints
+*.npy
+*.npz
+*.pt
+*.pth
+*.joblib
+*.parquet
+*.dat
+*.mat
+
+# Python & IDE artifacts
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+.DS_Store
+Thumbs.db

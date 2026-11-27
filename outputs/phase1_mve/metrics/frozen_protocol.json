@@ -1,0 +1,24 @@
+{
+  "frozen_at": "2026-11-06T14:34:44",
+  "statement": "特征定义、标签、折划分、模型与超参预算、评价指标与失败判据自此冻结；任何后续修改必须在报告中登记并重跑全部实验。",
+  "sha256_files": {
+    "configs/project.yaml": "b9ec8e3c9613f2e5d6f05d581301625abcf09050a946777532b9d225f79bec6c",
+    "configs/phase1_mve.yaml": "8c82715f7819f60537d7cf2cf932ab13af050f9c34fc0238d3efea6366bb32ed",
+    "data/phase1/feature_dictionary.csv": "bd5bd26517e87e0345954fef3a32865f38050bab391d9c6ec8d19b2be97b388e",
+    "data/phase1/features_A.parquet": "1b66ffa0bd023c4975ef5afd90e8b41e79ee302d388ee3cc484e4ae4eb60d900",
+    "data/phase1/features_B.parquet": "4107c423d0a6c541b6afe46baba440cd99ecc3e102546572c326675a5af0f2f5",
+    "data/phase1/labels.parquet": "432b2e7e3cd579d6350f9dcba1fdfeeb7ad800f3187fac105a509443dd372750",
+    "reports/phase1_feature_dictionary.md": "404668a18b3965dab8f78f8e3119ccf93d08ef745e28cc3a37eb5b556c9959b3",
+    "data/phase1/folds_MI_seed20251019.csv": "af73e4cc9f9c640dae3e1c72b7a57b4d7e72c55e80436eb25fee7e3b30537e87",
+    "data/phase1/folds_CD_seed20251019.csv": "5ffab0a39679f332ef8eca137dd325a41163c212d6b35ffa18ee7edc0f49fe1b",
+    "data/phase1/folds_MI_seed20251020.csv": "1d531e75856aaf65812843383ab3734b399105cde353e71ba6c1a9cc1a37e588",
+    "data/phase1/folds_CD_seed20251020.csv": "f7f58a9bee996c77f1fcafc656daee4905ef84b657dc978c470304dd1d7452a8",
+    "data/phase1/folds_MI_seed20251021.csv": "7fe64e89807fcccd4489498597960bbd3e7286e0cee1d324d9aecba95a13406d",
+    "data/phase1/folds_CD_seed20251021.csv": "5c7bf5e9c46dc70c224bca2198987ccde98568adac9f32110bfd58132fef0042"
+  },
+  "code_sha256": "3179631ff8c7a63648cd2f854c7d64f0f7a03f91a4a7260f36debcb35705e651",
+  "tests_sha256": "3451b1f3f0ac29fa85730bcb209a870904a264ec572cbb5de1fb308852642be1",
+  "fold10_used": false,
+  "georgia_used_for_modeling": false,
+  "pytest_result": "13 passed"
+}

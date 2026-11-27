@@ -1,0 +1,30 @@
+{
+  "frozen_at": "2026-11-08T16:12:22",
+  "statement": "Phase 3 的最终训练规则、模型清单、阈值规则、评价与统计方案自此冻结；fold 10 在任何训练/阈值/模型选择完成前不得访问。",
+  "locked_sha256": {
+    "configs/project.yaml": "b9ec8e3c9613f2e5d6f05d581301625abcf09050a946777532b9d225f79bec6c",
+    "configs/phase1_mve.yaml": "8c82715f7819f60537d7cf2cf932ab13af050f9c34fc0238d3efea6366bb32ed",
+    "configs/phase2.yaml": "5b7d8f7163af2397d6eb0a5ae1b481ebfbe2086bce83fbe83369de9dfa4a179b",
+    "data/phase1/feature_dictionary.csv": "bd5bd26517e87e0345954fef3a32865f38050bab391d9c6ec8d19b2be97b388e",
+    "data/phase1/features_A.parquet": "1b66ffa0bd023c4975ef5afd90e8b41e79ee302d388ee3cc484e4ae4eb60d900",
+    "data/phase1/features_B.parquet": "4107c423d0a6c541b6afe46baba440cd99ecc3e102546572c326675a5af0f2f5",
+    "data/phase1/labels.parquet": "432b2e7e3cd579d6350f9dcba1fdfeeb7ad800f3187fac105a509443dd372750",
+    "data/phase1/dl_signals.npy": "4913361ae78b7b61fdd64354d83e7b8c213d0e6734df57bee5d349e790de82fb",
+    "data/phase1/dl_index.parquet": "4532893d68474784f8fd86fbfc8da3fb628c8df52826f999d41ebe493053a439",
+    "outputs/phase1_mve/metrics/frozen_protocol.json": "e5e832218970d82a90e878c924d8879bf3055c80e73298f7a8401f4fef6394e7",
+    "outputs/phase2_c/metrics/frozen_protocol.json": "6c877da29e0e57dbc8e7a786fe389d49ee43dcca2898057644b3e783afd45184",
+    "outputs/phase2_dprime/metrics/frozen_protocol.json": "6b7bdc8a69239e53decf32facd7cd01688476f7223d9e34025564f4ddf40a2e4",
+    "reports/phase1_mve_report.md": "1a7637b2f0459f1b87d658f632515e86f8dd9adca6a621c2f307df6b578159b3",
+    "reports/phase2_c_report.md": "878548e087a4cc27a0c93e289f36a1d16b6eae352418fbff23f00ee2d1cbb573",
+    "reports/phase2_dprime_result.md": "742c041cc22605612ae319e64392cd959c206a33ff3c46faacbbc1084e0ecc91",
+    "data/phase1/folds_MI_seed20251019.csv": "af73e4cc9f9c640dae3e1c72b7a57b4d7e72c55e80436eb25fee7e3b30537e87",
+    "data/phase1/folds_MI_seed20251020.csv": "1d531e75856aaf65812843383ab3734b399105cde353e71ba6c1a9cc1a37e588",
+    "data/phase1/folds_MI_seed20251021.csv": "7fe64e89807fcccd4489498597960bbd3e7286e0cee1d324d9aecba95a13406d",
+    "data/phase1/folds_CD_seed20251019.csv": "5ffab0a39679f332ef8eca137dd325a41163c212d6b35ffa18ee7edc0f49fe1b",
+    "data/phase1/folds_CD_seed20251020.csv": "f7f58a9bee996c77f1fcafc656daee4905ef84b657dc978c470304dd1d7452a8",
+    "data/phase1/folds_CD_seed20251021.csv": "5c7bf5e9c46dc70c224bca2198987ccde98568adac9f32110bfd58132fef0042"
+  },
+  "code_sha256": "8334abe72338988c414b09e4c2a9cb89a025a12b6ef7e676b1cffd1438aad6d8",
+  "prereg_sha256": "",
+  "fold10_accessed_before_freeze": false
+}

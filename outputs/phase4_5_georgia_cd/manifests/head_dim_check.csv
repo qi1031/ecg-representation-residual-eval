@@ -1,0 +1,13 @@
+﻿seed,arch,group,head_in_dim,expected,ok,has_preproc
+20251019,resnet,C-only,256,256,True,True
+20251019,resnet,C+A+B,318,318,True,True
+20251019,tcn,C-only,64,64,True,True
+20251019,tcn,C+A+B,126,126,True,True
+20251020,resnet,C-only,256,256,True,True
+20251020,resnet,C+A+B,318,318,True,True
+20251020,tcn,C-only,64,64,True,True
+20251020,tcn,C+A+B,126,126,True,True
+20251021,resnet,C-only,256,256,True,True
+20251021,resnet,C+A+B,318,318,True,True
+20251021,tcn,C-only,64,64,True,True
+20251021,tcn,C+A+B,126,126,True,True

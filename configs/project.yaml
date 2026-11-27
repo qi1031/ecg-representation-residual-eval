@@ -1,0 +1,21 @@
+# Project configuration (single source of truth for data paths).
+# Update ptbxl_root and georgia_root to point to your local dataset downloads.
+
+project:
+  name: "ecg-representation-evaluation"
+  phase: "phase1_mve"
+
+project_root: "."
+ptbxl_root: "data/raw/ptb-xl"
+georgia_root: "data/raw/georgia"
+mapping_scored: "data/phase0/dx_mapping_scored.csv"
+mapping_unscored: "data/phase0/dx_mapping_unscored.csv"
+data_root: "data/phase1"
+output_root: "outputs/phase1_mve"
+
+sampling_rate: 250
+source_sampling_rate: 500
+random_seeds: [20251019, 20251020, 20251021]
+label_names: ["MI", "CD"]
+
+leads: ["I", "II", "III", "aVR", "aVL", "aVF", "V1", "V2", "V3", "V4", "V5", "V6"]

@@ -1,0 +1,27 @@
+{
+  "frozen_at": "2026-11-07T18:49:01",
+  "statement": "D′ 的双 backbone、融合输入、训练协议、确定性策略、阈值、评价与 G4 自此冻结；任何改动必须重新登记并重跑全部实验。",
+  "sha256_files": {
+    "reports/phase2_dprime_preregistration.md": "5341ec915c5ee776856b868fd2522fe289a0091411cc55c3dc0a25a72f84650e",
+    "reports/phase2_dprime_preregistration.json": "88a655a2471f674ac7ca481aafc89a48adc30bdc78a621c32f234e5795963e97",
+    "configs/phase2.yaml": "5b7d8f7163af2397d6eb0a5ae1b481ebfbe2086bce83fbe83369de9dfa4a179b",
+    "tests/test_dprime.py": "315fdec345792b85cc8ec8fa036862c19df8e8912c751a787f2a2644e2b13290",
+    "data/phase1/dl_signals.npy": "4913361ae78b7b61fdd64354d83e7b8c213d0e6734df57bee5d349e790de82fb",
+    "data/phase1/dl_index.parquet": "4532893d68474784f8fd86fbfc8da3fb628c8df52826f999d41ebe493053a439",
+    "data/phase1/features_A.parquet": "1b66ffa0bd023c4975ef5afd90e8b41e79ee302d388ee3cc484e4ae4eb60d900",
+    "data/phase1/features_B.parquet": "4107c423d0a6c541b6afe46baba440cd99ecc3e102546572c326675a5af0f2f5",
+    "data/phase1/labels.parquet": "432b2e7e3cd579d6350f9dcba1fdfeeb7ad800f3187fac105a509443dd372750",
+    "data/phase1/feature_dictionary.csv": "bd5bd26517e87e0345954fef3a32865f38050bab391d9c6ec8d19b2be97b388e",
+    "data/phase1/folds_MI_seed20251019.csv": "af73e4cc9f9c640dae3e1c72b7a57b4d7e72c55e80436eb25fee7e3b30537e87",
+    "data/phase1/folds_MI_seed20251020.csv": "1d531e75856aaf65812843383ab3734b399105cde353e71ba6c1a9cc1a37e588",
+    "data/phase1/folds_MI_seed20251021.csv": "7fe64e89807fcccd4489498597960bbd3e7286e0cee1d324d9aecba95a13406d",
+    "data/phase1/folds_CD_seed20251019.csv": "5ffab0a39679f332ef8eca137dd325a41163c212d6b35ffa18ee7edc0f49fe1b",
+    "data/phase1/folds_CD_seed20251020.csv": "f7f58a9bee996c77f1fcafc656daee4905ef84b657dc978c470304dd1d7452a8",
+    "data/phase1/folds_CD_seed20251021.csv": "5c7bf5e9c46dc70c224bca2198987ccde98568adac9f32110bfd58132fef0042"
+  },
+  "code_sha256": "8334abe72338988c414b09e4c2a9cb89a025a12b6ef7e676b1cffd1438aad6d8",
+  "tests_result": "12 passed",
+  "fold10_used": false,
+  "fold9_used_for_training": false,
+  "georgia_used_for_modeling": false
+}

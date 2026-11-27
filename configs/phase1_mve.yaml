@@ -1,0 +1,47 @@
+# Phase 1 MVE 实验协议（冻结后不得修改）。
+# 运行脚本会把本文件的 SHA256 记录到 metrics 中。
+
+data:
+  folds_train: [1, 2, 3, 4, 5, 6, 7, 8]
+  fold_val: 9
+  fold_test: 10          # 本阶段完全冻结
+  cv_folds: 5
+  inner_cv_folds: 3
+  exclude_no_diagnostic: true   # Phase 0：411 条无诊断编码记录排除
+
+preprocess:
+  target_fs: 250
+  resample:
+    up: 1
+    down: 2
+    window: kaiser
+    beta: 5.0
+  normalize: train_fold_only
+
+features:
+  A:
+    version: "A-v1.0"
+    name: "人工形态特征"
+  B:
+    version: "B-v1.0"
+    name: "频域与小波特征"
+
+labels: ["MI", "CD"]
+
+models:
+  logreg:
+    Cs: [0.01, 0.1, 1.0, 10.0]
+    max_iter: 2000
+  hgb:
+    max_leaf_nodes: [15, 31]
+    learning_rate: [0.05, 0.1]
+    max_iter: 200
+    early_stopping: false
+
+evaluation:
+  target_specificity: 0.90
+  bootstrap_reps: 1000
+  bootstrap_seed: 20251019
+  seeds: [20251019, 20251020, 20251021]
+
+groups: ["baseline", "A", "B", "A+B"]
