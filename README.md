@@ -1,8 +1,8 @@
-# Comparative Evaluation of Handcrafted, Spectral, and Deep Representations for Multilead ECG Disease Recognition
+# Handcrafted, Spectral, and Deep Representations for 12-Lead Electrocardiogram Classification
 
 Reproducibility package accompanying the manuscript:
 
-> **Comparative Evaluation of Handcrafted, Spectral, and Deep Representations for Multilead ECG Disease Recognition: Internal PTB-XL Evaluation and External CD Validation on Georgia**
+> **Handcrafted, Spectral, and Deep Representations for 12-Lead Electrocardiogram Classification: Residual Value and External Validation**
 
 This package contains the complete analysis code, fixed patient-level fold manifests, hyperparameter configurations, and derived metric/prediction tables. **No raw patient ECG waveforms are redistributed.**
 
