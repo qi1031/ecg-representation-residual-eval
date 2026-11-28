@@ -55,8 +55,8 @@ def train_backbone(cache, tr_idx, y_tr, va_idx, y_va, arch: str, model_cfg: dict
                    train_cfg: dict, seed: int, device: str = "cuda",
                    deterministic: bool = True):
     """backbone-a：内层训练/验证，早停后返回最优模型与元信息。"""
-    set_determinism(deterministic)
     set_seed(seed)
+    set_determinism(deterministic)
     stats = lead_stats(cache, tr_idx)
     dl_tr = DataLoader(ECGDataset(cache, tr_idx, y_tr, stats),
                        batch_size=train_cfg["batch_size"], shuffle=True,
@@ -90,8 +90,8 @@ def train_backbone_fixed(cache, tr_idx, y_tr, epochs: int, arch: str, model_cfg:
                          train_cfg: dict, seed: int, device: str = "cuda",
                          deterministic: bool = True):
     """backbone-b：完整外层训练集，固定轮数（= backbone-a 的 best epoch），无早停。"""
-    set_determinism(deterministic)
     set_seed(seed)
+    set_determinism(deterministic)
     stats = lead_stats(cache, tr_idx)
     dl_tr = DataLoader(ECGDataset(cache, tr_idx, y_tr, stats),
                        batch_size=train_cfg["batch_size"], shuffle=True,

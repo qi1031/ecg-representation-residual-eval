@@ -79,7 +79,7 @@ FEATURE_SUBGROUPS = {
 def get_subgroup(feat: str, family: str) -> str:
     if family == "A":
         return FEATURE_SUBGROUPS.get(feat, "Other A")
-    if feat.startswith("bp_8_15_"):
+    if feat in ("bp_8_15_v1v3_rel", "bp_8_15_v5v6_rel", "bp_8_15_ratio_v5v6_v1v3"):
         return "Spatial spectral contrast"
     if feat.startswith("bp_") or feat in ("spectral_entropy", "dominant_freq_hz", "band_ratio_low_high"):
         return "Welch spectral"

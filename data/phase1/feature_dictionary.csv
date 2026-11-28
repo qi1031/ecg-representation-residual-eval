@@ -40,7 +40,7 @@ B,B-v1.0,4,bp_15_30_rel,ratio,12 导联均值,15–30 Hz 相对功率,Welch
 B,B-v1.0,5,bp_30_45_rel,ratio,12 导联均值,30–45 Hz 相对功率,Welch
 B,B-v1.0,6,spectral_entropy,nats,12 导联均值,归一化功率谱熵,-Σp·ln p / ln N（0.5–45 Hz）
 B,B-v1.0,7,dominant_freq_hz,Hz,12 导联均值,主频,PSD 最大处频率（0.5–45 Hz）
-B,B-v1.0,8,band_ratio_low_high,ratio,12 导联均值,低频/高频功率比,(0.5–4)/(15–45) Hz
+B,B-v1.0,8,band_ratio_low_high,ratio,12 导联均值,低频/高频功率比,(0.5–4)/(30–45) Hz
 B,B-v1.0,9,wav_rel_A5,ratio,12 导联均值,db4 5 层近似系数相对能量（0–3.9 Hz）,小波能量/总能量
 B,B-v1.0,10,wav_rel_D5,ratio,12 导联均值,D5 相对能量（3.9–7.8 Hz）,同上
 B,B-v1.0,11,wav_rel_D4,ratio,12 导联均值,D4 相对能量（7.8–15.6 Hz）,同上

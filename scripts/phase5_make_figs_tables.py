@@ -12,7 +12,7 @@ import matplotlib.pyplot as plt
 
 ROOT = Path(__file__).resolve().parents[1]
 P5 = ROOT / "outputs" / "phase5_supplementary"
-SUB = ROOT / "paper" / "bspc_submission"
+SUB = ROOT / "paper" / "jelc_submission"
 
 # ------------------------------------------------------------------
 # Load all verified ground-truth CSVs
@@ -77,8 +77,8 @@ short_sub = [
     "Axes & voltage (A, 4)",
     "ST/T repol. (A, 6)",
     "Rhythm & int. (A, 8)",
-    "Welch spectral (B, 7)",
-    "Spatial spect. (B, 4)",
+    "Welch spectral (B, 8)",
+    "Spatial spect. (B, 3)",
     "Wavelet bands (B, 13)",
 ]
 
@@ -224,6 +224,7 @@ t11_lines = [
     r"\label{tab:probing}",
     r"\scriptsize",
     r"\setlength{\tabcolsep}{4pt}",
+    r"\resizebox{\linewidth}{!}{%",
     r"\begin{tabular}{lllrrrrrr}",
     r"\toprule",
     r"Task & Architecture & Family ($n$) & Mean $R^2$ & Median $R^2$ (IQR) & Max $R^2$ & $R^2 \ge 0.50$ & Median $r$ & Relevance $\rho$ ($p$) \\",
@@ -245,7 +246,7 @@ for task in ("MI", "CD"):
             )
 t11_lines += [
     r"\bottomrule",
-    r"\end{tabular}",
+    r"\end{tabular}}",
     r"\end{table}",
     "",
 ]
@@ -265,6 +266,7 @@ t12_lines = [
     r"\label{tab:e2e}",
     r"\scriptsize",
     r"\setlength{\tabcolsep}{3.5pt}",
+    r"\resizebox{\linewidth}{!}{%",
     r"\begin{tabular}{lllrrrrrr}",
     r"\toprule",
     r"Eval. & Task & Model & AUROC & AUPRC & Sens. & Spec. & Brier & $\Delta$AUROC (95\% CI; $p$) \\",
@@ -304,7 +306,7 @@ for task in ("MI", "CD"):
 
 t12_lines += [
     r"\bottomrule",
-    r"\end{tabular}",
+    r"\end{tabular}}",
     r"\end{table}",
     "",
 ]
@@ -323,10 +325,11 @@ def esc_tex(s: str) -> str:
 
 t15_lines = [
     r"\begin{table}[htbp]\centering",
-    r"\caption{Complete feature-level linear probing $R^2$ (mean across 3 seeds, 5-fold patient-level CV) for all 34 morphological (A) and 24 spectral/wavelet (B) features. $\Delta_{\mathrm{CD}-\mathrm{MI}}$ denotes ResNet1D CD minus ResNet1D MI probing $R^2$ (supplementary).}",
+    r"\caption{Complete feature-level linear probing $R^2$ (mean across 3 seeds, 5-fold patient-level CV) for all 34 morphological (A) and 24 spectral/wavelet (B) features. $\Delta_{\mathrm{CD}-\mathrm{MI}}$ denotes ResNet1D CD minus ResNet1D MI probing $R^2$.}",
     r"\label{tab:probing_full}",
     r"\tiny",
     r"\setlength{\tabcolsep}{3.2pt}",
+    r"\resizebox{\linewidth}{!}{%",
     r"\begin{tabular}{lllrrrrr}",
     r"\toprule",
     r"Fam. & Subgroup & Feature & ResNet1D (MI) & ResNet1D (CD) & TCN (MI) & TCN (CD) & $\Delta_{\mathrm{CD}-\mathrm{MI}}$ (ResNet1D) \\",
@@ -347,7 +350,7 @@ for _, row in piv.iterrows():
     )
 t15_lines += [
     r"\bottomrule",
-    r"\end{tabular}",
+    r"\end{tabular}}",
     r"\end{table}",
     "",
 ]

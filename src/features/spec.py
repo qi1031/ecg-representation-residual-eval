@@ -54,7 +54,7 @@ B_SPEC = [
     ("bp_30_45_rel", "ratio", "12 导联均值", "30–45 Hz 相对功率", "Welch"),
     ("spectral_entropy", "nats", "12 导联均值", "归一化功率谱熵", "-Σp·ln p / ln N（0.5–45 Hz）"),
     ("dominant_freq_hz", "Hz", "12 导联均值", "主频", "PSD 最大处频率（0.5–45 Hz）"),
-    ("band_ratio_low_high", "ratio", "12 导联均值", "低频/高频功率比", "(0.5–4)/(15–45) Hz"),
+    ("band_ratio_low_high", "ratio", "12 导联均值", "低频/高频功率比", "(0.5–4)/(30–45) Hz"),
     ("wav_rel_A5", "ratio", "12 导联均值", "db4 5 层近似系数相对能量（0–3.9 Hz）", "小波能量/总能量"),
     ("wav_rel_D5", "ratio", "12 导联均值", "D5 相对能量（3.9–7.8 Hz）", "同上"),
     ("wav_rel_D4", "ratio", "12 导联均值", "D4 相对能量（7.8–15.6 Hz）", "同上"),
